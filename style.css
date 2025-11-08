@@ -1,0 +1,110 @@
+html {
+    font-size: 22px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    /* font-variant: small-caps; */
+    font-smooth: never;
+}
+
+body {
+    background-color: #000000;
+    margin: 0;
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 95vh;
+}
+
+.login-content {
+    display: flex;
+    flex-direction: row;
+    align-items: left;
+    gap: 60px;
+}
+
+.title_login {
+    color: #ffffff;
+    font-size: 100px;
+    margin: 0;
+}
+
+span {
+    background-color: #efefef;
+    border: 5px outset #ffffff;
+    padding: 50px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    width: 450px;
+}
+
+.repos_env {
+    float: right;
+    /*padding-top: 20px;*/
+}
+
+
+input[type="checkbox"],
+input[type="password"],
+input[type="text"],
+input[type="reset"],
+input[type="submit"] {
+    vertical-align: middle;
+    width: 26px;
+    height: 26px;
+    border-width: 3px;
+    font-weight: bold;
+    font-size: 22px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+input[type="password"],
+input[type="text"] {
+    width: 150px;
+    height: 26px;
+}
+
+/* RESET SUBMIT */
+input[type="reset"],
+input[type="submit"] {
+    width: 90px;
+    height: 34px;
+}
+
+input[type="reset"]:hover,
+input[type="submit"]:hover {
+    background-color: #000000;
+    color:#ffffff
+}
+
+input[type="reset"]:focus,
+input[type="submit"]:focus {
+    background-color: #efefef;
+    color:#000000
+}
+
+/*--*/
+input[type="checkbox"] {
+    accent-color: #000000;
+    /* outline: inset #cbcbcb; */
+}
+
+::selection {
+    color: rgb(255, 255, 255);
+    background: rgb(0, 0, 0);
+}
+
+h1 {
+    padding-bottom: 5px;
+    font-size: 55px;
+}
+
+.test {
+    background-color: #000000;
+    float: left;
+    height: 200px;
+    width: 200px;
+    text-align: center;
+}
